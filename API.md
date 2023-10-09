@@ -21,3 +21,24 @@ Runtime
 // where arguments handler is context and current node and node inputs.
 ``` 
 
+### definitions
+
+```javascript
+Pin {
+  side: 'In' | 'Out'
+  name?: string
+  dataType?: boolean | string | number | object
+  defaultValue?: any
+}
+
+Node {
+  name: string 
+  title: string
+  pins: Pin[]
+  data?: any
+  executable?: boolean
+}
+```
+
+
+
