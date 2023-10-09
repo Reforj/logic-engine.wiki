@@ -17,6 +17,7 @@ NodesRegister
 Runtime is a scoped runtime class to build and run logic.
 ```
 Runtime
-|--defineNodeHandler(nodeName: string, ({context, node}, ...inputs) => any)  where arguments handler is context and current node and node inputs.
+|--defineNodeHandler(nodeName: string, ({context, node}, ...inputs) => any)  
+// where arguments handler is context and current node and node inputs.
 ``` 
 
