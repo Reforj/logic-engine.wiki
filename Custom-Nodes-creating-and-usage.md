@@ -31,3 +31,21 @@ fn({id: 1}) // first argument relate to user context
 
 ```
 
+
+## Custom Node Component Api
+
+```javascript 
+  node: StateNode 
+  sockets: ReactNode
+  inputPins: ExistsPin[]
+  outputPins: ExistsPin[]
+  renderInputPin(pin: ExistsPin): ReactNode
+  renderOutputPin(pin: ExistsPin): ReactNode
+  disconnectPin(pin: ExistsPin): void
+  disconnectAllPins(): void
+  changePin(pin: ExistsPin): void
+  changePins(pins: ExistsPin[]): void
+  createPin(pin: Pin): ExistsPin
+  removePin(data: ExistsPin): void
+  changeData(data: any): void
+```
