@@ -44,8 +44,7 @@ fn({id: 1}) // first argument relate to user context
   disconnectPin(pin: ExistsPin): void
   disconnectAllPins(): void
   changePin(pin: ExistsPin): void
-  changePins(pins: ExistsPin[]): void
   createPin(pin: Pin): ExistsPin
   removePin(data: ExistsPin): void
-  changeData(data: any): void
+  change({data?: any, nodes?: ExistsPin[]}): void
 ```
